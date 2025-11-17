@@ -1,0 +1,7 @@
+backend:
+  image: "1367avinash/hospital-backend:latest"
+  port: 8080
+
+frontend:
+  image: "1367avinash/hospital-frontend:latest"
+  port: 80
